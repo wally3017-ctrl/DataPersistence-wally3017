@@ -1,0 +1,22 @@
+# Build output
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+.vs/
+
+# Object files
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.exe
+
+# NuGet
+packages/
